@@ -4,9 +4,14 @@ import handler from '../../api/chat.js'
 import { createRequest, createResponse } from './helpers.js'
 
 const generateContent = vi.hoisted(() => vi.fn())
+const createClient = vi.hoisted(() => vi.fn())
 vi.mock('@google/genai', () => ({
   GoogleGenAI: class {
     models = { generateContent }
+
+    constructor(options) {
+      createClient(options)
+    }
   },
 }))
 
@@ -21,6 +26,11 @@ describe('chat function', () => {
     const response = createResponse()
     await handler(createRequest({ message: 'Compétences ?' }), response)
     expect(response).toMatchObject({ statusCode: 200, data: { reply: 'Python et Java.' } })
+  })
+
+  it('uses the API version that serves preview models', async () => {
+    await handler(createRequest({ message: 'Compétences ?' }), createResponse())
+    expect(createClient).toHaveBeenCalledWith({ apiKey: 'gemini-key', apiVersion: 'v1beta' })
   })
 
   it.each([undefined, '', '  ', 42, 'a'.repeat(1001)])('rejects an invalid message', async (message) => {

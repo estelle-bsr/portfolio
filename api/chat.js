@@ -4,6 +4,8 @@ import { SYSTEM_PROMPT } from './_lib/prompt.js'
 import { MAX_CHAT_MESSAGE_LENGTH, readChatHistory, readText } from './_lib/validation.js'
 
 const CHAT_MODEL = 'gemini-3-flash-preview'
+// Preview models are not served by "v1", the default version of the SDK.
+const GEMINI_API_VERSION = 'v1beta'
 const MAX_OUTPUT_TOKENS = 4096
 const CHAT_LIMITS = { maxRequests: 20, windowMs: 10 * 60 * 1000 }
 
@@ -22,7 +24,7 @@ async function handleChat(request, response) {
     return response.status(500).json({ error: 'server_error' })
   }
 
-  const gemini = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY })
+  const gemini = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY, apiVersion: GEMINI_API_VERSION })
   const { text } = await gemini.models.generateContent({
     model: CHAT_MODEL,
     contents: [...readChatHistory(request.body.history), { role: 'user', parts: [{ text: message }] }],
