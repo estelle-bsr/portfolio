@@ -19,7 +19,8 @@ async function isCaptchaValid(captchaToken) {
     body: new URLSearchParams({ secret: process.env.HCAPTCHA_SECRET_KEY, response: captchaToken }),
     signal: AbortSignal.timeout(SERVICE_TIMEOUT_MS),
   })
-  const { success } = await verification.json()
+  const { success, 'error-codes': errorCodes } = await verification.json()
+  if (success !== true) console.warn('hCaptcha refused the token:', errorCodes)
   return success === true
 }
 
@@ -41,6 +42,7 @@ async function sendContactEmail(fields) {
     }),
     signal: AbortSignal.timeout(SERVICE_TIMEOUT_MS),
   })
+  if (!response.ok) console.error(`Brevo refused the email (${response.status}):`, await response.text())
   return response.ok
 }
 
@@ -55,7 +57,10 @@ async function handleContact(request, response) {
   if (request.body?.website) return response.status(200).json({ success: true })
 
   const fields = readContactForm(request.body)
-  if (!fields) return response.status(400).json({ error: 'invalid_form' })
+  if (!fields) {
+    console.warn('Invalid contact form.')
+    return response.status(400).json({ error: 'invalid_form' })
+  }
 
   if (!process.env.HCAPTCHA_SECRET_KEY || !process.env.BREVO_API_KEY) {
     console.error('Missing HCAPTCHA_SECRET_KEY or BREVO_API_KEY.')
