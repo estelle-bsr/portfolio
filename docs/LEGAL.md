@@ -18,7 +18,6 @@ Le texte de référence pour les visiteurs est la page [Mentions légales](https
 
 - **Supprimer les messages reçus** au plus tard 12 mois après le dernier échange, dans la messagerie et dans l'historique Brevo.
 - **Répondre sous un mois** à toute demande d'accès ou de suppression.
-- **Utiliser l'offre payante de l'API Gemini** : les [conditions de Google](https://ai.google.dev/gemini-api/terms) l'imposent pour un service proposé dans l'Espace économique européen.
 - **Tenir à jour ses coordonnées** auprès de Vercel, condition pour ne pas publier son adresse.
 - **Obtenir l'accord** des personnes reconnaissables sur les photos avant de les publier.
 
