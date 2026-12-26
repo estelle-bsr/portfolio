@@ -12,7 +12,7 @@ const ANIMATED_TITLES = '.hero-title, .section-title'
 const CARDS = '.project-card, .skill-card, .info-card, .timeline-card, .skills-row'
 const TILTED_CARDS = '.skill-card, .info-card, .timeline-card'
 const HERO_ENTRANCE = [
-  ['.hero .eyebrow', { y: 14 }, 0.1],
+  ['.hero-name, .hero .eyebrow', { y: 14 }, 0.1],
   ['.hero-title .reveal-word-inner', { yPercent: 110, stagger: 0.025 }, 0.25],
   ['.hero-desc', { y: 20 }, 0.4],
   ['.hero-sub', { y: 20 }, 0.5],

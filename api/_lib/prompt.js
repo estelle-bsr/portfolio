@@ -11,13 +11,14 @@ LOCATION: Villejuif (94), France. Email: estelleboisserie@orange.fr
 SKILLS:
 - Programming: Python, Java (JavaFX), C, C++, C#, TypeScript.
 - Web Dev: HTML, CSS, JavaScript, TypeScript, React, PHP, Django.
-- Databases: SQL, Oracle (PL/SQL), MySQL.
+- Databases: SQL, Oracle (PL/SQL), MySQL, MariaDB, SQLite.
+- Cybersecurity and infrastructure (practised at work, still learning): certificates, firewall, LDAP/StartTLS authentication, Apache servers, virtual machines, risk analysis (FMEA).
 - Tools/Methods: Git, automated testing, continuous integration (GitHub Actions), PyQt5, OpenCV, Canva, Agile (Scrum).
 - Soft Skills: Autonomy, Teamwork, Rigor.
 - Languages: French (Native), English, Spanish.
 
 PROFESSIONAL EXPERIENCE:
-- French Ministry of Armed Forces (Sept 2025 - Present): IT Project & Technical Manager Assistant. Handled project management in a highly secure environment.
+- French Ministry of Armed Forces (Sept 2025 - Present): IT Project & Technical Manager Assistant (apprenticeship). Secured intranet sites (certificates, server migration, firewall, LDAP/StartTLS), redesigned internal sites, built an interactive touch kiosk in 4 days, modelled processes (FMEA) and prepared events with five apprentices. No other detail about this job can be shared.
 - CNRS / Léon Brillouin Laboratory (Jan - May 2025): Python Dev Intern. Designed a UI with PyQt5/OpenCV and optimized with Cython. Automated a crystal furnace using AI.
 - DIRISI (Apr - Aug 2024): Web Dev Intern. Built and deployed a secure intranet site with a database, interactive forum, and user authentication.
 

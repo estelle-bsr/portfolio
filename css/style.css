@@ -24,7 +24,7 @@
   --bg-2: #1c1c1c;
   --text-0: #efefef;
   --text-1: #b3b3b3;
-  --text-2: #828282;
+  --text-2: #9a9a9a;
   --border-rgb: 42, 42, 42;
 
   /* Brand Colors */
@@ -193,18 +193,6 @@ textarea {
   line-height: 1.15;
   letter-spacing: -0.01em;
   color: var(--text-0);
-}
-
-.text-justify,
-.hero-desc,
-.about-text,
-.info-sub,
-.project-desc,
-.timeline-desc,
-.contact-lead {
-  text-align: justify;
-  hyphens: auto;
-  -webkit-hyphens: auto;
 }
 
 .reveal-word {
@@ -548,6 +536,13 @@ textarea {
   z-index: 2;
   width: 100%;
 }
+.hero-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: var(--text-0);
+  margin-bottom: 10px;
+}
 .hero-title {
   font-family: var(--font-display);
   font-weight: 600;
@@ -565,6 +560,7 @@ textarea {
   line-height: 1.6;
   border-left: 2px solid var(--raspberry);
   padding-left: 15px;
+  text-align: left;
 }
 .hero-sub {
   font-family: var(--font-body);
@@ -590,6 +586,9 @@ textarea {
   gap: 16px;
   margin-bottom: 56px;
   flex-wrap: wrap;
+}
+.hero-actions .btn {
+  padding: 15px 22px;
 }
 .hero-stats {
   display: flex;
@@ -725,6 +724,10 @@ textarea {
   margin-bottom: 16px;
   max-width: 650px;
   font-size: 0.95rem;
+}
+.about-text strong,
+.timeline-desc strong {
+  color: var(--text-0);
 }
 .about-cards {
   display: grid;

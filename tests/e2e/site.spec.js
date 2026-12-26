@@ -103,6 +103,22 @@ test('asks search engines not to index the site', async ({ request }) => {
   expect(response.headers()['x-robots-tag']).toContain('noindex')
 })
 
+test('never cuts a description that has no "read more" button', async ({ page }) => {
+  await page.goto('/')
+  for (const item of await page.locator('.timeline-item').all()) {
+    if ((await item.locator('.btn-read-more').count()) > 0) continue
+    const isCut = await item.locator('.timeline-desc').evaluate((text) => text.scrollHeight > text.clientHeight + 1)
+    expect(isCut).toBe(false)
+  }
+})
+
+test('offers the resume from the first screen', async ({ page, request }) => {
+  await page.goto('/')
+  const link = page.locator('.hero').getByRole('link', { name: 'Télécharger mon CV' })
+  await expect(link).toHaveAttribute('download', 'CV-Estelle-Boisserie.pdf')
+  expect((await request.get(await link.getAttribute('href'))).status()).toBe(200)
+})
+
 test('filters the timeline and expands a description', async ({ page }) => {
   await page.goto('/')
   await page.getByRole('button', { name: 'Bénévolat', exact: false }).first().click()
