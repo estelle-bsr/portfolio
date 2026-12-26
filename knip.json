@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["js/main.js", "api/*.js", "scripts/*.mjs"],
+  "project": ["js/**/*.js", "api/**/*.js", "scripts/**/*.mjs", "tests/**/*.js"],
+  "ignoreDependencies": ["three", "gsap", "canvas-confetti"]
+}

@@ -1,78 +1,353 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr" data-theme="dark">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#121212">
-  <title>Mentions Légales — Estelle Boisserie</title>
-  <link rel="icon" href="assets/imgs/logo.png" type="image/PNG">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="translations.js" defer></script>
-  <script src="script.js" defer></script>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#121212" />
+    <title>Mentions légales — Estelle Boisserie</title>
+    <link rel="icon" href="assets/imgs/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" type="module"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="nav.skipToContent">Aller au contenu principal</a>
 
-  <!-- Main Navigation -->
-  <header class="navbar scrolled" style="border-bottom: 1px solid var(--glass-border);">
-    <div class="nav-inner">
-      <a href="index.html" class="logo-wrapper" aria-label="Retour accueil">
-        <svg class="logo-svg" viewBox="0 0 100 40" width="80" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <text x="5" y="30" font-family="Outfit, sans-serif" font-size="32" font-weight="800" fill="currentColor">E<tspan fill="#d1345b">.</tspan>B</text>
-        </svg>
-      </a>
-
-      <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-aria-label="nav.languageLabel" style="margin-left: auto; margin-right: 20px;">
-        <button type="button" class="lang-option is-active" data-lang="fr" aria-pressed="true">FR</button>
-        <button type="button" class="lang-option" data-lang="en" aria-pressed="false">EN</button>
+    <!-- Header -->
+    <header class="navbar scrolled">
+      <div class="nav-inner">
+        <a href="index.html" class="logo-wrapper" aria-label="Retour à l'accueil" data-i18n-aria-label="nav.homeLabel"
+          ><svg
+            class="logo-svg"
+            viewBox="0 0 100 40"
+            width="80"
+            height="32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <text x="5" y="30" font-family="Outfit, sans-serif" font-size="32" font-weight="800" fill="currentColor">
+              E
+              <tspan fill="#d1345b">.</tspan>
+              B
+            </text>
+          </svg></a
+        >
+        <div class="legal-actions">
+          <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-aria-label="nav.languageLabel">
+            <button type="button" class="lang-option is-active" data-lang="fr" aria-pressed="true">FR</button>
+            <button type="button" class="lang-option" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Changer de thème clair ou sombre"
+            data-i18n-aria-label="nav.themeToggleLabel"
+          >
+            <span class="icon-dark" aria-hidden="true">&#9789;</span>
+            <span class="icon-light" aria-hidden="true">&#9728;</span>
+          </button>
+          <a href="index.html" class="btn btn-ghost" data-i18n="legal.backBtn">Retour au portfolio</a>
+        </div>
       </div>
+    </header>
 
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Changer de thème clair ou sombre" data-i18n-aria-label="nav.themeToggleLabel" style="margin-right: 15px;">
-        <span class="icon-dark" aria-hidden="true">&#9789;</span>
-        <span class="icon-light" aria-hidden="true">&#9728;</span>
-      </button>
+    <!-- Legal Content -->
+    <main id="main-content" class="legal-main section-inner">
+      <article class="glass-card legal-content" lang="fr" data-language-content="fr">
+        <h1>Mentions légales et politique de confidentialité</h1>
+        <p>Dernière mise à jour : 24 décembre 2026.</p>
 
-      <a href="index.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;" data-i18n="legal.backBtn"></a>
-    </div>
-  </header>
+        <h2>1. Éditrice du site</h2>
+        <p>
+          Ce site est édité à titre non professionnel par <strong>Estelle Boisserie</strong>, directrice de la
+          publication.<br />Contact : <a href="mailto:estelleboisserie@orange.fr">estelleboisserie@orange.fr</a>
+        </p>
+        <p>
+          Conformément à l'article 1-1, II de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie
+          numérique (LCEN), son adresse personnelle n'est pas publiée. Ses coordonnées ont été transmises à l'hébergeur.
+        </p>
 
-  <!-- Legal Content -->
-  <main id="main-content" style="padding-top: 140px; padding-bottom: 80px;">
-    <section class="section-inner">
-      <h1 class="section-title" style="margin-bottom: 40px;" data-i18n="legal.title"></h1>
-      
-      <div class="glass-card" style="padding: 40px; color: var(--text-1);">
-        <h2 style="color: var(--text-0); font-family: var(--font-display); margin-bottom: 15px; font-size: 1.4rem;" data-i18n="legal.editorTitle"></h2>
-        <p class="text-justify" style="margin-bottom: 25px;" data-i18n-html="legal.editorText"></p>
+        <h2>2. Hébergement</h2>
+        <p>
+          Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis. Site web :
+          <a href="https://vercel.com" target="_blank" rel="noopener">vercel.com</a>, contact :
+          <a href="mailto:privacy@vercel.com">privacy@vercel.com</a>
+        </p>
 
-        <h2 style="color: var(--text-0); font-family: var(--font-display); margin-bottom: 15px; font-size: 1.4rem;" data-i18n="legal.hostTitle"></h2>
-        <p class="text-justify" style="margin-bottom: 25px;" data-i18n-html="legal.hostText"></p>
+        <h2>3. Données personnelles</h2>
+        <p>
+          Estelle Boisserie est responsable du traitement des données décrites ci-dessous. Elles ne sont ni vendues, ni
+          utilisées à des fins publicitaires.
+        </p>
+        <div class="legal-table">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Situation</th>
+                <th scope="col">Données</th>
+                <th scope="col">Finalité</th>
+                <th scope="col">Destinataires</th>
+                <th scope="col">Conservation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Visite du site</td>
+                <td>Adresse IP, données techniques de connexion</td>
+                <td>Fonctionnement et sécurité du site</td>
+                <td>Vercel</td>
+                <td>Durée fixée par Vercel</td>
+              </tr>
+              <tr>
+                <td>Formulaire de contact</td>
+                <td>Nom, email, message</td>
+                <td>Vous répondre</td>
+                <td>Vercel, Brevo, messagerie Orange</td>
+                <td>12 mois au plus après le dernier échange</td>
+              </tr>
+              <tr>
+                <td>Captcha du formulaire</td>
+                <td>Adresse IP, données du navigateur et d'interaction</td>
+                <td>Bloquer les robots</td>
+                <td>hCaptcha (Intuition Machines, Inc.)</td>
+                <td>Durée fixée par hCaptcha</td>
+              </tr>
+              <tr>
+                <td>Assistant IA</td>
+                <td>Questions posées et réponses</td>
+                <td>Répondre aux questions sur le parcours d'Estelle Boisserie</td>
+                <td>Vercel, Google (API Gemini)</td>
+                <td>Aucune conservation par l'éditrice ; durée limitée fixée par Google</td>
+              </tr>
+              <tr>
+                <td>Formulaire et assistant IA</td>
+                <td>Adresse IP</td>
+                <td>Limiter le nombre de requêtes</td>
+                <td>Vercel</td>
+                <td>En mémoire vive uniquement, le temps d'appliquer la limite</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>Base légale :</strong> l'intérêt légitime de l'éditrice (RGPD, article 6.1.f) à répondre aux messages
+          reçus, à présenter son parcours et à protéger le site contre les abus. Le formulaire et l'assistant sont
+          facultatifs : vous pouvez aussi écrire directement par email.
+        </p>
+        <p>
+          <strong>Transferts hors de l'Union européenne :</strong> Vercel, Google et hCaptcha peuvent traiter des
+          données aux États-Unis. Ces transferts s'appuient sur le cadre de protection des données UE-États-Unis (Data
+          Privacy Framework) ou sur des clauses contractuelles types.
+        </p>
+        <p>
+          <strong>Politiques des prestataires :</strong>
+          <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener">Vercel</a>,
+          <a href="https://www.brevo.com/fr/legal/privacypolicy/" target="_blank" rel="noopener">Brevo</a>,
+          <a href="https://www.hcaptcha.com/privacy" target="_blank" rel="noopener">hCaptcha</a>,
+          <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Google</a>.
+        </p>
 
-        <h2 style="color: var(--text-0); font-family: var(--font-display); margin-bottom: 15px; font-size: 1.4rem;" data-i18n="legal.dataTitle"></h2>
-        <p class="text-justify" style="margin-bottom: 25px;" data-i18n-html="legal.dataText"></p>
+        <h2>4. Vos droits</h2>
+        <p>
+          Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et d'opposition. Pour
+          l'exercer, écrivez à <a href="mailto:estelleboisserie@orange.fr">estelleboisserie@orange.fr</a> : vous
+          recevrez une réponse dans un délai d'un mois. Si cette réponse ne vous convient pas, vous pouvez adresser une
+          réclamation à la <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">CNIL</a>.
+        </p>
 
-        <h2 style="color: var(--text-0); font-family: var(--font-display); margin-bottom: 15px; font-size: 1.4rem;" data-i18n="legal.cookiesTitle"></h2>
-        <p class="text-justify" style="margin-bottom: 25px;" data-i18n-html="legal.cookiesText"></p>
+        <h2>5. Assistant IA</h2>
+        <p>
+          La fenêtre de discussion est un <strong>système d'intelligence artificielle</strong> (Google Gemini), et non
+          une personne. Ses réponses sont générées automatiquement à partir du CV d'Estelle Boisserie : elles peuvent
+          contenir des erreurs et n'engagent pas l'éditrice. N'y indiquez aucune donnée personnelle ou confidentielle.
+          Cet assistant est réservé aux personnes majeures.
+        </p>
 
-        <h2 style="color: var(--text-0); font-family: var(--font-display); margin-bottom: 15px; font-size: 1.4rem;" data-i18n="legal.ipTitle"></h2>
-        <p class="text-justify" data-i18n-html="legal.ipText"></p>
+        <h2>6. Cookies</h2>
+        <p>
+          Ce site ne dépose aucun cookie et n'utilise aucun outil de publicité ou de mesure d'audience. Les
+          bibliothèques et les polices sont hébergées avec le site. hCaptcha n'est chargé que lorsque vous commencez à
+          remplir le formulaire de contact ; il peut alors déposer des cookies nécessaires à la détection des robots.
+        </p>
+
+        <h2>7. Propriété intellectuelle</h2>
+        <p>
+          Les textes, les photos, le CV, le design et le code source du site appartiennent à Estelle Boisserie, sauf
+          mention contraire. Vous pouvez consulter le site et lire son code. Toute copie, modification ou réutilisation,
+          commerciale ou non, est interdite sans accord écrit (<a
+            href="https://github.com/estelle-bsr/portfolio/blob/main/LICENSE"
+            target="_blank"
+            rel="noopener"
+            >conditions complètes</a
+          >). Les bibliothèques et polices tierces restent soumises à
+          <a href="https://github.com/estelle-bsr/portfolio/blob/main/CREDITS.md" target="_blank" rel="noopener"
+            >leurs propres licences</a
+          >. Les marques citées appartiennent à leurs propriétaires.
+        </p>
+
+        <h2>8. Responsabilité</h2>
+        <p>
+          Les informations sont fournies à titre indicatif. L'éditrice n'est pas responsable du contenu des sites
+          externes vers lesquels pointent les liens. Le droit français s'applique.
+        </p>
+      </article>
+
+      <article class="glass-card legal-content" lang="en" data-language-content="en" hidden>
+        <h1>Legal notice and privacy policy</h1>
+        <p>Last updated: December 24, 2026. The French version prevails.</p>
+
+        <h2>1. Publisher</h2>
+        <p>
+          This site is published on a non-professional basis by <strong>Estelle Boisserie</strong>, publication
+          director.<br />Contact: <a href="mailto:estelleboisserie@orange.fr">estelleboisserie@orange.fr</a>
+        </p>
+        <p>
+          In accordance with Article 1-1, II of French law no. 2004-575 of June 21, 2004 (LCEN), her personal address is
+          not published. Her contact details have been provided to the host.
+        </p>
+
+        <h2>2. Hosting</h2>
+        <p>
+          Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, United States. Website:
+          <a href="https://vercel.com" target="_blank" rel="noopener">vercel.com</a>, contact:
+          <a href="mailto:privacy@vercel.com">privacy@vercel.com</a>
+        </p>
+
+        <h2>3. Personal data</h2>
+        <p>
+          Estelle Boisserie is the controller of the data described below. It is neither sold nor used for advertising.
+        </p>
+        <div class="legal-table">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Situation</th>
+                <th scope="col">Data</th>
+                <th scope="col">Purpose</th>
+                <th scope="col">Recipients</th>
+                <th scope="col">Retention</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Visiting the site</td>
+                <td>IP address, technical connection data</td>
+                <td>Operation and security of the site</td>
+                <td>Vercel</td>
+                <td>Period set by Vercel</td>
+              </tr>
+              <tr>
+                <td>Contact form</td>
+                <td>Name, email, message</td>
+                <td>Replying to you</td>
+                <td>Vercel, Brevo, Orange mailbox</td>
+                <td>At most 12 months after the last exchange</td>
+              </tr>
+              <tr>
+                <td>Form captcha</td>
+                <td>IP address, browser and interaction data</td>
+                <td>Blocking robots</td>
+                <td>hCaptcha (Intuition Machines, Inc.)</td>
+                <td>Period set by hCaptcha</td>
+              </tr>
+              <tr>
+                <td>AI assistant</td>
+                <td>Questions and answers</td>
+                <td>Answering questions about Estelle Boisserie's background</td>
+                <td>Vercel, Google (Gemini API)</td>
+                <td>Not kept by the publisher; limited period set by Google</td>
+              </tr>
+              <tr>
+                <td>Form and AI assistant</td>
+                <td>IP address</td>
+                <td>Limiting the number of requests</td>
+                <td>Vercel</td>
+                <td>In memory only, while the limit applies</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>Legal basis:</strong> the publisher's legitimate interest (GDPR, Article 6.1.f) in replying to
+          messages, presenting her background and protecting the site against abuse. The form and the assistant are
+          optional: you can also write directly by email.
+        </p>
+        <p>
+          <strong>Transfers outside the European Union:</strong> Vercel, Google and hCaptcha may process data in the
+          United States. These transfers rely on the EU-U.S. Data Privacy Framework or on standard contractual clauses.
+        </p>
+        <p>
+          <strong>Provider policies:</strong>
+          <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener">Vercel</a>,
+          <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener">Brevo</a>,
+          <a href="https://www.hcaptcha.com/privacy" target="_blank" rel="noopener">hCaptcha</a>,
+          <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener">Google</a>.
+        </p>
+
+        <h2>4. Your rights</h2>
+        <p>
+          You have the right to access, rectify, erase, restrict and object to the processing of your data. To exercise
+          it, write to <a href="mailto:estelleboisserie@orange.fr">estelleboisserie@orange.fr</a>: you will receive a
+          reply within one month. If the reply does not satisfy you, you can lodge a complaint with the
+          <a href="https://www.cnil.fr/en" target="_blank" rel="noopener">CNIL</a>, the French data protection
+          authority.
+        </p>
+
+        <h2>5. AI assistant</h2>
+        <p>
+          The chat window is an <strong>artificial intelligence system</strong> (Google Gemini), not a person. Its
+          answers are generated automatically from Estelle Boisserie's resume: they may contain errors and are not
+          binding on the publisher. Do not enter any personal or confidential data. This assistant is for adults only.
+        </p>
+
+        <h2>6. Cookies</h2>
+        <p>
+          This site sets no cookies and uses no advertising or analytics tool. Libraries and fonts are hosted with the
+          site. hCaptcha is only loaded when you start filling in the contact form; it may then set cookies needed to
+          detect robots.
+        </p>
+
+        <h2>7. Intellectual property</h2>
+        <p>
+          The texts, photos, resume, design and source code of the site belong to Estelle Boisserie, unless otherwise
+          stated. You may visit the site and read its code. Any copy, modification or reuse, commercial or not, is
+          prohibited without written consent (<a
+            href="https://github.com/estelle-bsr/portfolio/blob/main/LICENSE"
+            target="_blank"
+            rel="noopener"
+            >full terms</a
+          >). Third-party libraries and fonts remain under
+          <a href="https://github.com/estelle-bsr/portfolio/blob/main/CREDITS.md" target="_blank" rel="noopener"
+            >their own licenses</a
+          >. Trademarks belong to their owners.
+        </p>
+
+        <h2>8. Liability</h2>
+        <p>
+          Information is provided for guidance only. The publisher is not responsible for the content of external sites
+          linked from this one. French law applies.
+        </p>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="section-inner footer-inner">
+        <a href="index.html" class="logo">E<span class="logo-dot">.</span>B</a>
+        <p class="footer-text">
+          &copy; <span id="year"></span> <span data-i18n="footer.text">Estelle Boisserie.</span>
+          <span class="footer-separator" aria-hidden="true">|</span>
+          <a
+            href="https://github.com/estelle-bsr/portfolio"
+            target="_blank"
+            rel="noopener"
+            data-i18n="footer.github"
+            class="legal-link"
+            >Code source</a
+          >
+        </p>
       </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="section-inner footer-inner">
-      <a href="index.html" class="logo">E<span class="logo-dot">.</span>B</a>
-      <p class="footer-text">
-        &copy; <span id="year"></span> <span data-i18n="footer.text"></span>
-        <span style="margin: 0 10px;">|</span> <a href="https://github.com/estelle-bsr/portfolio" target="_blank" rel="noopener" data-i18n="footer.github" class="legal-link"></a>
-      </p>
-    </div>
-  </footer>
-
-</body>
+    </footer>
+  </body>
 </html>
