@@ -1,49 +1,42 @@
-# Portfolio Professionnel — Estelle Boisserie
+# Portfolio — Estelle Boisserie
 
-Bienvenue sur le dépôt de mon portfolio en ligne ! Ce site a été conçu pour présenter mon parcours d'étudiante ingénieure en cybersécurité (EPITA), mes compétences techniques ainsi que mes projets académiques et professionnels.
+Site personnel présentant mon parcours d'étudiante ingénieure en cybersécurité à l'EPITA, mes compétences et mes projets. Disponible en français et en anglais, en thème sombre et clair, sur ordinateur et sur téléphone.
 
-🌐 **Voir le site en direct :** [https://portfolio-estelle-bsr.vercel.app/](https://portfolio-estelle-bsr.vercel.app/)
+**Voir le site : [portfolio-estelle-bsr.vercel.app](https://portfolio-estelle-bsr.vercel.app/)**
 
----
+> **Dépôt personnel, en consultation uniquement.** Vous pouvez visiter le site et lire le code ; toute copie, modification ou réutilisation est interdite sans mon accord écrit (voir [LICENSE](LICENSE)).
 
-## 🛠️ Stack Technique & Architecture
+## Ce que contient le site
 
-Ce projet repose sur une architecture moderne séparant le frontend statique et le backend serverless :
+| Partie           | Contenu                                                                     |
+| ---------------- | --------------------------------------------------------------------------- |
+| **Accueil**      | Présentation, chiffres clés et forme 3D animée                              |
+| **Compétences**  | Langages, web, bases de données, outils, langues                            |
+| **Projets**      | 14 projets, avec démonstration ou code quand ils sont publics               |
+| **Parcours**     | Expériences, formation et bénévolat, avec filtres et photos                 |
+| **Contact**      | Formulaire protégé contre les robots, liens et CV                           |
+| **Assistant IA** | Répond aux questions sur mon parcours (Google Gemini, signalé comme une IA) |
 
-* **Frontend :** HTML5, CSS3 pur (avec variables dynamiques et variables de thèmes clair/sombre), JavaScript (ES6+).
-* **Animations & 3D :** GSAP (ScrollTrigger) pour les animations fluides et Three.js pour la scène 3D interactive du Hero.
-* **Internationalisation (i18n) :** Système de traduction dynamique natif (Français / Anglais) géré via `translations.js`.
-* **Backend & Sécurité (Vercel Serverless Functions) :** 
-  * `/api/contact.js` : Validation hCaptcha et routage des emails via l'API **Brevo**.
-  * `/api/chat.js` : Endpoint gérant le terminal interactif de l'intelligence artificielle.
-* **Sécurité & Anti-spam :** Protection hCaptcha intégrée sur le formulaire de contact.
+## Points techniques
 
----
+- **Sans framework** : HTML, CSS et JavaScript en petits modules, avec GSAP et Three.js pour les animations.
+- **Sécurité** : politique de contenu stricte, aucun HTML injecté, données validées côté serveur, limite de fréquence, clés gardées sur le serveur.
+- **Vie privée** : aucun cookie du site, aucune mesure d'audience, aucun CDN.
+- **Robustesse** : le contenu reste lisible sans JavaScript et sans WebGL.
+- **Qualité** : tests unitaires et tests dans un navigateur, lancés à chaque modification.
 
-## 📂 Structure du Projet
+## En savoir plus
 
-```text
-├── api/
-│   ├── chat.js         # Backend serverless pour le terminal IA
-│   └── contact.js      # Backend serverless (validation hCaptcha + API Brevo)
-├── assets/             # Images, icônes, polices et CV PDF
-├── index.html          # Page principale du portfolio
-├── mentions-legales.html # Pages légales et politique de confidentialité (RGPD)
-├── package.json        # Configuration des dépendances Node.js / Vercel
-├── robots.txt          # Directives pour les moteurs de recherche
-├── script.js           # Logique interactive, GSAP et gestion du formulaire
-├── style.css           # Styles globaux, responsive design et glassmorphism
-└── translations.js     # Dictionnaire des traductions FR/EN
-```
+| Pour…                              | Document                                             |
+| ---------------------------------- | ---------------------------------------------------- |
+| Découvrir le site, sans technique  | [docs/GUIDE.md](docs/GUIDE.md)                       |
+| Comprendre les choix techniques    | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)         |
+| Voir l'identité visuelle           | [docs/CHARTE-GRAPHIQUE.md](docs/CHARTE-GRAPHIQUE.md) |
+| Connaître le cadre juridique       | [docs/LEGAL.md](docs/LEGAL.md)                       |
+| Voir les bibliothèques et services | [CREDITS.md](CREDITS.md)                             |
 
----
+## Contact
 
-## 🛡️ Conformité & Sécurité
-* **RGPD :** Aucun cookie de tracking publicitaire n'est utilisé. Le traitement des données du formulaire est sécurisé et conforme.
-* **Variables d'environnement :** Les clés secrètes (API Brevo, clé secrète hCaptcha, clés API IA) sont gérées de manière sécurisée côté serveur via Vercel et ne sont jamais exposées dans le code source.
+[LinkedIn](https://www.linkedin.com/in/estelle-boisserie) · [estelleboisserie@orange.fr](mailto:estelleboisserie@orange.fr)
 
----
-
-## 👩‍💻 Contact
-* **LinkedIn :** [linkedin.com/in/estelle-boisserie](https://www.linkedin.com/in/estelle-boisserie)
-* **Email :** estelleboisserie@orange.fr
+© 2026 Estelle BOISSERIE. Tous droits réservés.
