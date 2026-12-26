@@ -92,3 +92,8 @@ it('publishes no image that reveals where it was taken', () => {
     expect(readFileSync(join('assets/imgs', name), 'latin1'), name).not.toMatch(/GPSLatitude|Exif\0\0/)
   })
 })
+
+it('only excludes root files from the deployment, so that "docs" never hides "assets/docs"', () => {
+  const patterns = readFileSync('.vercelignore', 'utf8').trim().split('\n')
+  patterns.forEach((pattern) => expect(pattern).toMatch(/^\//))
+})
