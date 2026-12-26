@@ -87,6 +87,17 @@ test('shows six projects, then all of them on demand', async ({ page }) => {
   await expect(page.locator('.project-card:visible')).toHaveCount(6)
 })
 
+test('puts every card in its final position after its entrance', async ({ page }) => {
+  await page.goto('/')
+  for (const section of await page.locator('main > .section').all()) {
+    await section.evaluate((element) => element.scrollIntoView({ behavior: 'instant' }))
+    for (const card of await section.locator('.glass-card:visible').all()) {
+      await expect(card).toHaveCSS('opacity', '1')
+      await expect(card).toHaveCSS('transform', /^(none|matrix\(1, 0, 0, 1, 0, 0\))$/)
+    }
+  }
+})
+
 test('asks search engines not to index the site', async ({ request }) => {
   const response = await request.get('/')
   expect(response.headers()['x-robots-tag']).toContain('noindex')

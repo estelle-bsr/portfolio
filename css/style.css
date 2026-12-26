@@ -275,9 +275,8 @@ textarea {
   border-radius: var(--radius-m);
   backdrop-filter: blur(18px);
   box-shadow: 0 10px 40px -20px rgba(0, 0, 0, 0.2);
-  transition:
-    transform var(--dur) var(--ease),
-    border-color var(--dur) var(--ease);
+  /* No transition on transform: GSAP animates it, and both together leave the cards shifted. */
+  transition: border-color var(--dur) var(--ease);
 }
 .has-corners {
   position: relative;
