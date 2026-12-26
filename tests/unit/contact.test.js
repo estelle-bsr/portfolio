@@ -24,7 +24,9 @@ async function submit(form) {
  */
 function mockServices(isCaptchaValid, isEmailAccepted) {
   const fetchMock = vi.fn(async (url) =>
-    url.includes('hcaptcha') ? Response.json({ success: isCaptchaValid }) : { ok: isEmailAccepted },
+    url.includes('hcaptcha')
+      ? Response.json({ success: isCaptchaValid, 'error-codes': isCaptchaValid ? undefined : ['invalid-input-secret'] })
+      : Response.json({ code: 'unauthorized' }, { status: isEmailAccepted ? 201 : 401 }),
   )
   vi.stubGlobal('fetch', fetchMock)
   return fetchMock
@@ -38,6 +40,7 @@ describe('contact function', () => {
   afterEach(() => {
     vi.unstubAllEnvs()
     vi.unstubAllGlobals()
+    vi.restoreAllMocks()
   })
 
   it('sends the email, with the visitor as reply address', async () => {
@@ -67,14 +70,18 @@ describe('contact function', () => {
   })
 
   it('sends nothing when the captcha is refused', async () => {
+    const log = vi.spyOn(console, 'warn').mockReturnValue()
     const fetchMock = mockServices(false, true)
     expect((await submit(VALID_FORM)).statusCode).toBe(400)
+    expect(log).toHaveBeenCalledWith(expect.any(String), ['invalid-input-secret'])
     expect(fetchMock).toHaveBeenCalledTimes(1)
   })
 
   it('reports a Brevo failure', async () => {
+    const log = vi.spyOn(console, 'error').mockReturnValue()
     mockServices(true, false)
     expect((await submit(VALID_FORM)).statusCode).toBe(502)
+    expect(log).toHaveBeenCalledWith(expect.stringContaining('401'), expect.stringContaining('unauthorized'))
   })
 })
 
