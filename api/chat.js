@@ -1,4 +1,4 @@
-import { GoogleGenAI } from '@google/genai'
+import { GoogleGenAI, ThinkingLevel } from '@google/genai'
 import { createPostHandler } from './_lib/http.js'
 import { SYSTEM_PROMPT } from './_lib/prompt.js'
 import { MAX_CHAT_MESSAGE_LENGTH, readChatHistory, readText } from './_lib/validation.js'
@@ -7,6 +7,7 @@ const CHAT_MODEL = 'gemini-3-flash-preview'
 // Preview models are not served by "v1", the default version of the SDK.
 const GEMINI_API_VERSION = 'v1beta'
 const MAX_OUTPUT_TOKENS = 4096
+const REPLY_TIMEOUT_MS = 20_000
 const CHAT_LIMITS = { maxRequests: 20, windowMs: 10 * 60 * 1000 }
 
 /**
@@ -28,7 +29,12 @@ async function handleChat(request, response) {
   const { text } = await gemini.models.generateContent({
     model: CHAT_MODEL,
     contents: [...readChatHistory(request.body.history), { role: 'user', parts: [{ text: message }] }],
-    config: { systemInstruction: SYSTEM_PROMPT, maxOutputTokens: MAX_OUTPUT_TOKENS },
+    config: {
+      systemInstruction: SYSTEM_PROMPT,
+      maxOutputTokens: MAX_OUTPUT_TOKENS,
+      thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+      abortSignal: AbortSignal.timeout(REPLY_TIMEOUT_MS),
+    },
   })
   if (!text) return response.status(502).json({ error: 'empty_reply' })
   return response.status(200).json({ reply: text })

@@ -6,6 +6,7 @@ import { createRequest, createResponse } from './helpers.js'
 const generateContent = vi.hoisted(() => vi.fn())
 const createClient = vi.hoisted(() => vi.fn())
 vi.mock('@google/genai', () => ({
+  ThinkingLevel: { LOW: 'LOW' },
   GoogleGenAI: class {
     models = { generateContent }
 
@@ -26,6 +27,11 @@ describe('chat function', () => {
     const response = createResponse()
     await handler(createRequest({ message: 'Compétences ?' }), response)
     expect(response).toMatchObject({ statusCode: 200, data: { reply: 'Python et Java.' } })
+  })
+
+  it('stops waiting when the model takes too long', async () => {
+    await handler(createRequest({ message: 'Compétences ?' }), createResponse())
+    expect(generateContent.mock.calls[0][0].config.abortSignal).toBeInstanceOf(AbortSignal)
   })
 
   it('uses the API version that serves preview models', async () => {

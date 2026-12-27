@@ -30,6 +30,15 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/assets/docs/CV.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"CV-Estelle-Boisserie.pdf\""
+        }
+      ]
     }
   ]
 }
