@@ -103,9 +103,9 @@ export const en = {
     proj2Desc:
       'Feasibility study and application of a supervised artificial intelligence to automate a crystal furnace via real-time image analysis.',
     proj3Tag: 'Security',
-    proj3Title: 'Secure Intranet — DIRISI',
+    proj3Title: 'Internal Site — DIRISI',
     proj3Desc:
-      'Designed and deployed an intranet site for the Ministry of Armed Forces with a database, interactive forum, and strong authentication.',
+      'Designed, developed and deployed an internal site for the Ministry of Armed Forces. Technical details are confidential.',
     proj4Tag: 'Robotics',
     proj4Title: 'Nao Robot (Chess Player)',
     proj4Desc:
@@ -189,7 +189,7 @@ export const en = {
     exp1Title: 'Apprentice — IT Technical & Project Manager Assistant',
     exp1Place: 'Ministry of Armed Forces',
     exp1Desc:
-      "Developing and securing intranet sites under strict confidentiality rules.\n- **Infrastructure and security**: certificate management, migration to a new server (Apache, MariaDB, PHP), firewall and secure authentication (LDAP, StartTLS).\n- **Web development**: redesign of internal sites to follow the French State's brand guidelines, and an interactive touch kiosk built in 4 days.\n- **Project management**: risk analysis (FMEA), process modelling and event preparation with a team of five apprentices (DEF'LAN, European Heritage Days).",
+      "Developing internal sites and managing projects under strict confidentiality rules.\n- **Web development**: creating, redesigning and securing internal sites, and an interactive touch kiosk built in 4 days.\n- **Project management**: risk analysis, process modelling and event preparation with a team of five apprentices (DEF'LAN, European Heritage Days).",
     exp2Date: 'Sept. 2025 — Aug. 2028',
     exp2Title: 'Engineering Degree, Cybersecurity',
     exp2Place: 'EPITA — Paris Area',
@@ -224,7 +224,7 @@ export const en = {
     exp8Title: 'Web Development Intern',
     exp8Place: 'DIRISI — Ministry of Armed Forces',
     exp8Desc:
-      'Developed a secure intranet site. Discovered military standards and completed secrecy protection training, confirming my interest in the Defense sector.',
+      'Developed an internal site. Discovered military standards and completed secrecy protection training, confirming my interest in the Defense sector.',
     exp9Date: 'Sept. 2023 — Sept. 2025',
     exp9Title: 'Babysitter',
     exp9Place: 'Nounou-top',

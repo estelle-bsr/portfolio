@@ -103,9 +103,9 @@ export const fr = {
     proj2Desc:
       "Étude de faisabilité et application d'une IA supervisée pour l'automatisation du pilotage d'un four à cristaux via l'analyse d'images en temps réel.",
     proj3Tag: 'Sécurité',
-    proj3Title: 'Intranet sécurisé — DIRISI',
+    proj3Title: 'Site interne — DIRISI',
     proj3Desc:
-      "Conception et déploiement d'un site intranet pour le Ministère des Armées intégrant base de données, forum interactif et authentification forte.",
+      "Conception, développement et déploiement d'un site interne pour le Ministère des Armées. Les détails techniques sont confidentiels.",
     proj4Tag: 'Robotique',
     proj4Title: "Robot Nao (Joueur d'échecs)",
     proj4Desc:
@@ -189,7 +189,7 @@ export const fr = {
     exp1Title: 'Alternante — Assistante responsable technique du service et de projet informatique',
     exp1Place: 'Ministère des Armées · Contrat en alternance',
     exp1Desc:
-      "Développement et sécurisation de sites intranet, dans un milieu soumis à des règles strictes de confidentialité.\n- **Infrastructure et sécurité** : gestion des certificats, migration vers un nouveau serveur (Apache, MariaDB, PHP), pare-feu et authentification sécurisée (LDAP, StartTLS).\n- **Développement web** : refonte de sites internes selon la charte graphique de l'État et création d'une borne interactive tactile en 4 jours.\n- **Gestion de projet** : analyse de risques (AMDEC), modélisation de processus et préparation d'événements avec une équipe de cinq apprentis (DEF'LAN, Journées européennes du patrimoine).",
+      "Développement de sites internes et gestion de projet, dans un milieu soumis à des règles strictes de confidentialité.\n- **Développement web** : création, refonte et sécurisation de sites internes, et réalisation d'une borne interactive tactile en 4 jours.\n- **Gestion de projet** : analyse de risques, modélisation de processus et préparation d'événements avec une équipe de cinq apprentis (DEF'LAN, Journées européennes du patrimoine).",
     exp2Date: 'Sept. 2025 — Août 2028',
     exp2Title: "Diplôme d'ingénieur en Cybersécurité",
     exp2Place: "EPITA — École d'Ingénieurs en Informatique",
@@ -224,7 +224,7 @@ export const fr = {
     exp8Title: 'Stagiaire en développement Web',
     exp8Place: "DIRISI — Direction Interarmées des Réseaux d'Infrastructure et des Systèmes d'Information",
     exp8Desc:
-      "Développement d'un site intranet sécurisé. Découverte du milieu militaire, apprentissage des normes et directives, et formation à la protection du secret.",
+      "Développement d'un site interne. Découverte du milieu militaire, apprentissage des normes et directives, et formation à la protection du secret.",
     exp9Date: 'Sept. 2023 — Sept. 2025',
     exp9Title: 'Babysitter',
     exp9Place: 'Nounou-top',
