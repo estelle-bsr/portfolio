@@ -27,7 +27,7 @@ export const fr = {
     ctaPrimary: 'Voir mon parcours',
     ctaResume: 'Télécharger mon CV',
     ctaSecondary: 'Me contacter',
-    stat1Label: 'Expériences en informatique',
+    stat1Label: 'Expériences professionnelles en informatique',
     stat2Label: 'Projets réalisés',
     stat3Label: 'Langues parlées',
     badgeCyber: 'Cybersécurité',

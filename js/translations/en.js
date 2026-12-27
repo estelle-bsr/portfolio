@@ -27,7 +27,7 @@ export const en = {
     ctaPrimary: 'View my background',
     ctaResume: 'Download my resume',
     ctaSecondary: 'Contact me',
-    stat1Label: 'IT work experiences',
+    stat1Label: 'Professional IT experiences',
     stat2Label: 'Completed projects',
     stat3Label: 'Spoken languages',
     badgeCyber: 'Cybersecurity',
