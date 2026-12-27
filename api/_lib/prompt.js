@@ -24,7 +24,7 @@ PROFESSIONAL EXPERIENCE:
 - DIRISI (Apr - Aug 2024): Web Dev Intern. Built and deployed a secure intranet site with a database, interactive forum, and user authentication.
 
 EDUCATION:
-- EPITA (2025-2029): Master's degree in Cybersecurity.
+- EPITA (Sept 2025 - Aug 2028): Master's degree in Cybersecurity.
 - IUT d'Orsay (2022-2025): Bachelor's in Computer Science.
 - Key Projects: Nao Robot (Python), "Matthé-Mystère" Educational App (Godot), Project Management tool (Java), Pizzeria App (Web).
 
