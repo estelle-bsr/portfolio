@@ -9,11 +9,12 @@ AVAILABILITY: 5 weeks minimum. Either Jan-Feb 2028 OR starting April 15, 2028.
 LOCATION: Villejuif (94), France. Email: estelleboisserie@orange.fr
 
 SKILLS:
-- Programming: Python, Java (JavaFX), C, C++, C#, TypeScript.
+- Programming: Python (PyQt5, Cython), Java (JavaFX), C, C++, C#, TypeScript, GDScript (Godot).
 - Web Dev: HTML, CSS, JavaScript, TypeScript, React, PHP, Django.
-- Databases: SQL, Oracle (PL/SQL), MySQL, MariaDB, SQLite.
+- Databases: SQL, Oracle (PL/SQL), MySQL, MariaDB, SQLite, data modelling.
+- AI and image analysis: supervised AI, OpenCV, FFmpeg.
 - Cybersecurity and infrastructure (practised at work, still learning): certificates, firewall, LDAP/StartTLS authentication, Apache servers, virtual machines, risk analysis (FMEA).
-- Tools/Methods: Git, automated testing, continuous integration (GitHub Actions), PyQt5, OpenCV, Canva, Agile (Scrum).
+- Tools/Methods: Git, automated testing, continuous integration (GitHub Actions), Canva, Agile (Scrum).
 - Soft Skills: Autonomy, Teamwork, Rigor.
 - Languages: French (Native), English, Spanish.
 
