@@ -27,7 +27,7 @@ export const fr = {
     ctaPrimary: 'Voir mon parcours',
     ctaResume: 'Télécharger mon CV',
     ctaSecondary: 'Me contacter',
-    stat1Label: 'Expériences pro',
+    stat1Label: 'Expériences en informatique',
     stat2Label: 'Projets réalisés',
     stat3Label: 'Langues parlées',
     badgeCyber: 'Cybersécurité',
@@ -64,6 +64,7 @@ export const fr = {
     interest6: 'Histoire & patrimoine',
   },
   skills: {
+    toolDocker: 'Docker (notions)',
     toolTests: 'Tests automatisés / CI',
     eyebrow: 'Compétences',
     title: 'Des compétences au service du projet',
@@ -77,6 +78,7 @@ export const fr = {
     cyberCertificates: 'Certificats',
     cyberFirewall: 'Pare-feu',
     cyberVirtualMachines: 'Machines virtuelles',
+    cyberNetworks: 'Réseaux IP (notions)',
     cyberRisks: 'Analyse de risques',
     softTitle: 'Savoir-être (Soft skills)',
     soft1: 'Flexibilité & Adaptation',
@@ -91,6 +93,7 @@ export const fr = {
   projects: {
     eyebrow: 'Projets',
     title: 'Une sélection de réalisations',
+    personalBadge: 'Projet personnel · 2026',
     proj1Tag: 'Interface & Perf',
     proj1Title: 'Interface de pilotage — CNRS',
     proj1Desc:

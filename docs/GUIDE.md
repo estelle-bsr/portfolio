@@ -8,7 +8,7 @@ Le site s'ouvre dans un navigateur, sur ordinateur ou sur téléphone, avec le l
 | ---------------------------- | ---------------------------------------------------------------- |
 | Changer de langue            | **FR / EN**, en haut de page (dans le menu **☰** sur téléphone) |
 | Passer du sombre au clair    | **☽ / ☀**, en haut à droite                                      |
-| Voir tous les projets        | **Voir tous les projets**, sous les six premiers                 |
+| Voir tous les projets        | **Voir tous les projets**, sous les trois premiers               |
 | Essayer un projet            | **Essayer en ligne** ou **Télécharger**, sur sa carte            |
 | Filtrer le parcours          | **Tout**, **Professionnel**, **Formation** ou **Bénévolat**      |
 | Lire une description entière | **Voir plus**                                                    |

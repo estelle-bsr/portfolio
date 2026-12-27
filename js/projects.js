@@ -1,6 +1,6 @@
 import { translateElement } from './i18n.js'
 
-const INITIALLY_VISIBLE_PROJECTS = 6
+const INITIALLY_VISIBLE_PROJECTS = 3
 
 /**
  * Shows the first projects only, with a button that reveals or hides the others.

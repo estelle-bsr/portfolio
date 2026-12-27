@@ -13,8 +13,8 @@ SKILLS:
 - Web Dev: HTML, CSS, JavaScript, TypeScript, React, PHP, Django.
 - Databases: SQL, Oracle (PL/SQL), MySQL, MariaDB, SQLite, data modelling.
 - AI and image analysis: supervised AI, OpenCV, FFmpeg.
-- Cybersecurity and infrastructure (practised at work, still learning): certificates, firewall, LDAP/StartTLS authentication, Apache servers, virtual machines, risk analysis (FMEA).
-- Tools/Methods: Git, automated testing, continuous integration (GitHub Actions), Canva, Agile (Scrum).
+- Cybersecurity and infrastructure (practised at work, still learning): certificates, firewall, LDAP/StartTLS authentication, Apache servers, virtual machines, risk analysis (FMEA). IP networks: basics from coursework and labs only.
+- Tools/Methods: Git, Linux (works on Arch at EPITA, has used Debian and Kali), Docker (basics from coursework), automated testing, continuous integration (GitHub Actions), Canva, Agile (Scrum).
 - Soft Skills: Autonomy, Teamwork, Rigor.
 - Languages: French (Native), English, Spanish.
 

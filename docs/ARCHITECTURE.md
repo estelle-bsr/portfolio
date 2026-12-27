@@ -27,7 +27,7 @@ js/
   i18n.js, translations/            Changement de langue ; textes français et anglais
   rich-text.js                      Affiche **gras** et listes sans jamais injecter de HTML
   navigation.js, timeline.js        Menu, thème ; filtres du parcours
-  projects.js                       Six premiers projets, puis tous sur demande
+  projects.js                       Trois projets personnels, puis tous sur demande
   dialogs.js                        Photo et messages de confirmation
   contact.js, captcha.js            Formulaire ; chargement de hCaptcha à la demande
   chatbot.js, api-client.js         Assistant IA ; appels aux fonctions serveur

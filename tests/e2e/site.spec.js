@@ -77,14 +77,15 @@ test('switches the language of the legal page', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Legal notice/)
 })
 
-test('shows six projects, then all of them on demand', async ({ page }) => {
+test('shows the three personal projects, then all of them on demand', async ({ page }) => {
   await page.goto('/')
-  await expect(page.locator('.project-card:visible')).toHaveCount(6)
+  await expect(page.locator('.project-card:visible')).toHaveCount(3)
+  await expect(page.locator('.project-badge:visible')).toHaveCount(3)
   await page.getByRole('button', { name: 'Voir tous les projets' }).click()
   await expect(page.locator('.project-card:visible')).toHaveCount(14)
   await expect(page.locator('.project-card').last()).toHaveCSS('opacity', '1')
   await page.getByRole('button', { name: 'Voir moins de projets' }).click()
-  await expect(page.locator('.project-card:visible')).toHaveCount(6)
+  await expect(page.locator('.project-card:visible')).toHaveCount(3)
 })
 
 test('puts every card in its final position after its entrance', async ({ page }) => {

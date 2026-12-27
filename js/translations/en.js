@@ -27,7 +27,7 @@ export const en = {
     ctaPrimary: 'View my background',
     ctaResume: 'Download my resume',
     ctaSecondary: 'Contact me',
-    stat1Label: 'Corporate experiences',
+    stat1Label: 'IT work experiences',
     stat2Label: 'Completed projects',
     stat3Label: 'Spoken languages',
     badgeCyber: 'Cybersecurity',
@@ -64,6 +64,7 @@ export const en = {
     interest6: 'History & Heritage',
   },
   skills: {
+    toolDocker: 'Docker (basics)',
     toolTests: 'Automated tests / CI',
     eyebrow: 'Skills',
     title: 'Skills that serve the project',
@@ -77,6 +78,7 @@ export const en = {
     cyberCertificates: 'Certificates',
     cyberFirewall: 'Firewall',
     cyberVirtualMachines: 'Virtual machines',
+    cyberNetworks: 'IP networks (basics)',
     cyberRisks: 'Risk analysis',
     softTitle: 'Soft Skills',
     soft1: 'Flexibility & Adaptation',
@@ -91,6 +93,7 @@ export const en = {
   projects: {
     eyebrow: 'Projects',
     title: 'A selection of my work',
+    personalBadge: 'Personal project · 2026',
     proj1Tag: 'UI & Perf',
     proj1Title: 'Control Interface — CNRS',
     proj1Desc:
