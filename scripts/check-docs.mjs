@@ -6,9 +6,9 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
-const SOURCE_DIRS = ['js', 'api', 'scripts']
+const SOURCE_DIRS = ['js', 'api', 'scripts', 'tests']
 const NAMED_FUNCTION =
-  /^\s*(export\s+)?(default\s+)?((async\s+)?function\s*\*?\s*\w+|(const|let)\s+\w+\s*(:[^=]+)?=\s*(async\s*)?(\([^)]*\)|\w+)\s*(:[^=]+)?=>|const\s+\w+\s*=\s*(useCallback|lazy)\(|(constructor|(public|private|readonly|static|async|\s)*\w+)\s*\([^)]*\)\s*(:[^{]+)?\{\s*$)/
+  /^\s*(export\s+)?(default\s+)?((async\s+)?function\s+\w+|const\s+\w+\s*=\s*(async\s*)?(\([^)]*\)|\w+)\s*=>|(async\s+)?\w+\s*\([^)]*\)\s*\{\s*$)/
 const NOT_A_METHOD = /^\s*(if|for|while|switch|catch|return|else|function)\b/
 
 /**

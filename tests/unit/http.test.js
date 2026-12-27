@@ -23,6 +23,12 @@ describe('createRateLimiter', () => {
 })
 
 describe('createPostHandler', () => {
+  /**
+   * Endpoint that always succeeds.
+   * @param {object} _request Unused request.
+   * @param {object} response Fake response.
+   * @returns {Promise<object>} Response with a success status.
+   */
   const succeed = async (_request, response) => response.status(200).json({ success: true })
 
   it.each([
@@ -48,6 +54,10 @@ describe('createPostHandler', () => {
   it('hides the details of unexpected errors', async () => {
     vi.spyOn(console, 'error').mockImplementation(() => {})
     const response = createResponse()
+    /**
+     * Endpoint that always fails.
+     * @returns {Promise<never>} Rejected promise.
+     */
     const fail = async () => Promise.reject(new Error('secret detail'))
     await createPostHandler(LIMITS, fail)(createRequest({}), response)
     expect(response).toMatchObject({ statusCode: 500, data: { error: 'server_error' } })

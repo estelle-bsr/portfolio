@@ -41,7 +41,14 @@ function normalise(text) {
   return text.replace(/\s+/g, '')
 }
 
-const getFrench = (key) => key.split('.').reduce((node, part) => node?.[part], fr)
+/**
+ * Finds a French text.
+ * @param {string} key Dot-separated path, such as "hero.title".
+ * @returns {string|string[]|undefined} Text, or undefined when it does not exist.
+ */
+function getFrench(key) {
+  return key.split('.').reduce((node, part) => node?.[part], fr)
+}
 
 describe('translations', () => {
   it('have the same keys in both languages', () => {

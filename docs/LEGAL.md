@@ -14,6 +14,21 @@ Le texte de référence pour les visiteurs est la page [Mentions légales](https
 | Loi Informatique et Libertés, art. 82 | Consentement aux traceurs non nécessaires     | Aucun cookie du site ; hCaptcha chargé seulement si le formulaire est utilisé |
 | Règlement européen sur l'IA, art. 50  | Signaler qu'on échange avec une IA            | Bandeau permanent et message d'accueil de l'assistant                         |
 
+## Où vont les données
+
+```mermaid
+flowchart LR
+  Visitor[Visiteur] -->|visite| Vercel[Vercel<br>hébergement]
+  Visitor -->|contrôle anti-robot| Captcha[hCaptcha]
+  Visitor -->|formulaire| Vercel
+  Visitor -->|question à l'assistant| Vercel
+  Vercel -->|message| Brevo[Brevo<br>envoi de l'email]
+  Vercel -->|question| Gemini[Google Gemini<br>réponse de l'IA]
+  Brevo --> Mailbox[Messagerie de l'éditrice<br>12 mois au plus]
+```
+
+Le site n'a aucune base de données : il transmet les messages et les questions sans les enregistrer.
+
 ## Ce que l'éditrice doit faire elle-même
 
 - **Supprimer les messages reçus** au plus tard 12 mois après le dernier échange, dans la messagerie et dans l'historique Brevo.

@@ -16,6 +16,21 @@ Le site suit la charte **Midnight Raspberry & Gold**, commune à mes projets. La
 | `--edu-color`       | `#d9c988` | `#8a6d1f` | Formation                     |
 | `--vol-color`       | `#34d399` | `#15803d` | Bénévolat                     |
 
+```mermaid
+flowchart LR
+  Background[Fond<br>--bg-0] --> Card[Carte translucide<br>--glass-bg]
+  Card --> Title[Titre<br>--text-0]
+  Card --> Text[Texte<br>--text-1]
+  Card --> Accent[Accent et bouton<br>--raspberry]
+  Card --> Detail[Touche décorative<br>--gold]
+  style Background fill:#121212,color:#efefef
+  style Card fill:#1c1c1c,color:#efefef
+  style Title fill:#efefef,color:#121212
+  style Text fill:#b3b3b3,color:#121212
+  style Accent fill:#d1345b,color:#fafafa
+  style Detail fill:#f3e5ab,color:#121212
+```
+
 La fenêtre de l'assistant IA reste sombre dans les deux thèmes, comme un terminal.
 
 ## Typographie

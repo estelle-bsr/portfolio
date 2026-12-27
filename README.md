@@ -37,6 +37,6 @@ Site personnel présentant mon parcours d'étudiante ingénieure en cybersécuri
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/estelle-boisserie) · [estelleboisserie@orange.fr](mailto:estelleboisserie@orange.fr)
+Pour me contacter, écrivez-moi sur [LinkedIn](https://www.linkedin.com/in/estelle-boisserie).
 
 © 2026 Estelle BOISSERIE. Tous droits réservés.

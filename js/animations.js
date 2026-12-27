@@ -4,6 +4,11 @@ import { prefersReducedMotion } from './motion.js'
 const REVEAL_DURATION = 0.8
 const REVEAL_EASE = 'power3.out'
 const COUNTER_DURATION = 1.6
+const COUNTER_DELAY = 1
+const TITLE_WORD_STAGGER = 0.03
+const TIMELINE_OFFSET_PX = 40
+const POINTER_FOLLOW = { duration: 0.5, ease: 'power2.out' }
+const POINTER_RELEASE = { duration: 0.6, ease: REVEAL_EASE }
 const CARD_TILT_DEGREES = 8
 const TILT_PERSPECTIVE_PX = 800
 const MAGNET_STRENGTH = { x: 0.3, y: 0.4 }
@@ -70,7 +75,7 @@ function animateHero() {
   const timeline = gsap.timeline({ defaults: { opacity: 0, ease: REVEAL_EASE, duration: REVEAL_DURATION } })
   HERO_ENTRANCE.forEach(([selector, from, startTime]) => timeline.from(selector, from, startTime))
   document.querySelectorAll('.stat-num').forEach((counter) => {
-    gsap.from(counter, { textContent: 0, snap: { textContent: 1 }, duration: COUNTER_DURATION, delay: 1 })
+    gsap.from(counter, { textContent: 0, snap: { textContent: 1 }, duration: COUNTER_DURATION, delay: COUNTER_DELAY })
   })
 }
 
@@ -92,12 +97,12 @@ function animateOnScroll() {
     gsap.from(words, {
       ...defaults,
       yPercent: 110,
-      stagger: 0.03,
+      stagger: TITLE_WORD_STAGGER,
       scrollTrigger: { trigger: title, start: 'top 85%' },
     })
   })
   document.querySelectorAll('.timeline-item').forEach((item, index) => {
-    const offset = index % 2 === 0 ? -40 : 40
+    const offset = index % 2 === 0 ? -TIMELINE_OFFSET_PX : TIMELINE_OFFSET_PX
     gsap.from(item, { ...defaults, x: offset, scrollTrigger: { trigger: item, start: 'top 85%' } })
   })
 }
@@ -130,9 +135,9 @@ function followPointer(selector, getMovement, rest) {
     element.addEventListener('mousemove', ({ clientX, clientY }) => {
       const bounds = element.getBoundingClientRect()
       const offset = { x: clientX - bounds.left - bounds.width / 2, y: clientY - bounds.top - bounds.height / 2 }
-      gsap.to(element, { ...getMovement(offset, bounds), duration: 0.5, ease: 'power2.out' })
+      gsap.to(element, { ...getMovement(offset, bounds), ...POINTER_FOLLOW })
     })
-    element.addEventListener('mouseleave', () => gsap.to(element, { ...rest, duration: 0.6, ease: REVEAL_EASE }))
+    element.addEventListener('mouseleave', () => gsap.to(element, { ...rest, ...POINTER_RELEASE }))
   })
 }
 

@@ -33,12 +33,16 @@
   --plum: #862b59;
   --gold: #f3e5ab;
   --on-accent: #fafafa;
+  --raspberry-rgb: 209, 52, 91;
+  --gold-rgb: 243, 229, 171;
 
   /* Semantic & UI Colors */
   --success: #28a745;
   --error: #dc3545;
   --edu-color: #d9c988;
   --vol-color: #34d399;
+  --edu-rgb: 217, 201, 136;
+  --vol-rgb: 52, 211, 153;
   --term-red: #ff5f56;
   --term-yellow: #ffbd2e;
   --term-green: #27c93f;
@@ -333,11 +337,11 @@ textarea {
 .btn-primary {
   background: linear-gradient(100deg, var(--raspberry-light), var(--plum));
   color: var(--on-accent);
-  box-shadow: 0 15px 40px -15px rgba(209, 52, 91, 0.6);
+  box-shadow: 0 15px 40px -15px rgba(var(--raspberry-rgb), 0.6);
 }
 .btn-primary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 20px 45px -12px rgba(209, 52, 91, 0.75);
+  box-shadow: 0 20px 45px -12px rgba(var(--raspberry-rgb), 0.75);
 }
 .btn-outline {
   background: transparent;
@@ -346,7 +350,7 @@ textarea {
 }
 .btn-outline:hover {
   border-color: var(--raspberry);
-  background: rgba(209, 52, 91, 0.08);
+  background: rgba(var(--raspberry-rgb), 0.08);
   transform: translateY(-3px);
 }
 .btn-ghost {
@@ -370,7 +374,7 @@ textarea {
 .halo-primary {
   width: 640px;
   height: 640px;
-  background: radial-gradient(circle, rgba(209, 52, 91, 0.55), transparent 70%);
+  background: radial-gradient(circle, rgba(var(--raspberry-rgb), 0.55), transparent 70%);
   top: -180px;
   left: 50%;
   transform: translateX(-30%);
@@ -378,7 +382,7 @@ textarea {
 .halo-secondary {
   width: 420px;
   height: 420px;
-  background: radial-gradient(circle, rgba(243, 229, 171, 0.25), transparent 70%);
+  background: radial-gradient(circle, rgba(var(--gold-rgb), 0.25), transparent 70%);
   bottom: -120px;
   right: -60px;
 }
@@ -1013,21 +1017,21 @@ textarea {
   font-weight: 600;
   text-transform: uppercase;
   color: var(--raspberry-light);
-  background: rgba(209, 52, 91, 0.12);
-  border: 1px solid rgba(209, 52, 91, 0.3);
+  background: rgba(var(--raspberry-rgb), 0.12);
+  border: 1px solid rgba(var(--raspberry-rgb), 0.3);
   border-radius: var(--radius-pill);
   padding: 4px 12px;
   margin-bottom: 12px;
 }
 .timeline-type-formation {
   color: var(--edu-color);
-  background: rgba(217, 201, 136, 0.14);
-  border-color: rgba(217, 201, 136, 0.35);
+  background: rgba(var(--edu-rgb), 0.14);
+  border-color: rgba(var(--edu-rgb), 0.35);
 }
 .timeline-type-vol {
   color: var(--vol-color);
-  background: rgba(52, 211, 153, 0.14);
-  border-color: rgba(52, 211, 153, 0.35);
+  background: rgba(var(--vol-rgb), 0.14);
+  border-color: rgba(var(--vol-rgb), 0.35);
 }
 
 /* Timeline Filters */
@@ -1057,7 +1061,7 @@ textarea {
   background: var(--raspberry);
   color: var(--on-accent);
   border-color: var(--raspberry);
-  box-shadow: 0 4px 15px rgba(209, 52, 91, 0.4);
+  box-shadow: 0 4px 15px rgba(var(--raspberry-rgb), 0.4);
 }
 
 .text-clamp {
@@ -1386,7 +1390,7 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 10px 25px rgba(209, 52, 91, 0.5);
+  box-shadow: 0 10px 25px rgba(var(--raspberry-rgb), 0.5);
   transition: transform var(--dur) var(--ease);
 }
 .chat-toggle-btn:hover {
@@ -1478,10 +1482,10 @@ textarea {
 .user-message {
   color: var(--raspberry-light);
   align-self: flex-end;
-  background: rgba(209, 52, 91, 0.1);
+  background: rgba(var(--raspberry-rgb), 0.1);
   padding: 8px 12px;
   border-radius: 8px;
-  border: 1px solid rgba(209, 52, 91, 0.2);
+  border: 1px solid rgba(var(--raspberry-rgb), 0.2);
 }
 .prompt-prefix {
   color: var(--term-green);

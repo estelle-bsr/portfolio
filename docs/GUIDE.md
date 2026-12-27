@@ -4,6 +4,20 @@ Ce guide présente le site sans vocabulaire technique.
 
 Le site s'ouvre dans un navigateur, sur ordinateur ou sur téléphone, avec le lien que vous avez reçu. Rien à installer, aucun compte à créer.
 
+## Le site en un coup d'œil
+
+```mermaid
+flowchart LR
+  Home[Accueil] --> About[À propos] --> Skills[Compétences] --> Projects[Projets] --> Career[Parcours] --> Contact[Contact]
+  Projects -.-> Demo[Démonstrations et code]
+  Contact -.-> Message[Formulaire, LinkedIn, CV]
+  Bubble((Bulle en bas<br>à droite)) -.-> Assistant[Assistant IA]
+```
+
+Les parties se suivent sur une seule page : faites défiler, ou utilisez le menu. La bulle de l'assistant reste toujours visible.
+
+## Que faire sur le site
+
 | Pour…                        | Faites ceci                                                      |
 | ---------------------------- | ---------------------------------------------------------------- |
 | Changer de langue            | **FR / EN**, en haut de page (dans le menu **☰** sur téléphone) |
@@ -21,7 +35,7 @@ Le site s'ouvre dans un navigateur, sur ordinateur ou sur téléphone, avec le l
 2. Un contrôle anti-robot apparaît : validez-le.
 3. Cliquez sur **Envoyer le message**. Une fenêtre confirme l'envoi.
 
-En cas d'erreur, votre texte est conservé : validez à nouveau le contrôle et réessayez, ou écrivez directement par email.
+En cas d'erreur, votre texte est conservé : validez à nouveau le contrôle et réessayez, ou écrivez-moi sur [LinkedIn](https://www.linkedin.com/in/estelle-boisserie).
 
 ## Poser une question à l'assistant IA
 

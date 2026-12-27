@@ -10,6 +10,10 @@ vi.mock('@google/genai', () => ({
   GoogleGenAI: class {
     models = { generateContent }
 
+    /**
+     * Records the options given to the SDK.
+     * @param {object} options Client options.
+     */
     constructor(options) {
       createClient(options)
     }
