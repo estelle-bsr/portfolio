@@ -104,8 +104,7 @@ export const en = {
       'Feasibility study and application of a supervised artificial intelligence to automate a crystal furnace via real-time image analysis.',
     proj3Tag: 'Security',
     proj3Title: 'Internal Site — DIRISI',
-    proj3Desc:
-      'Designed, developed and deployed an internal site for the Ministry of Armed Forces. Technical details are confidential.',
+    proj3Desc: 'Designed, developed and deployed an internal site for the Ministry of Armed Forces.',
     proj4Tag: 'Robotics',
     proj4Title: 'Nao Robot (Chess Player)',
     proj4Desc:

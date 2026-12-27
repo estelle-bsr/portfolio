@@ -104,8 +104,7 @@ export const fr = {
       "Étude de faisabilité et application d'une IA supervisée pour l'automatisation du pilotage d'un four à cristaux via l'analyse d'images en temps réel.",
     proj3Tag: 'Sécurité',
     proj3Title: 'Site interne — DIRISI',
-    proj3Desc:
-      "Conception, développement et déploiement d'un site interne pour le Ministère des Armées. Les détails techniques sont confidentiels.",
+    proj3Desc: "Conception, développement et déploiement d'un site interne pour le Ministère des Armées.",
     proj4Tag: 'Robotique',
     proj4Title: "Robot Nao (Joueur d'échecs)",
     proj4Desc:
