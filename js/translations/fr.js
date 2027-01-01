@@ -155,6 +155,10 @@ export const fr = {
     proj14Title: 'Mini-jeux hors ligne',
     proj14Desc:
       "19 jeux classiques dans une seule application de bureau, des échecs au billard. Adversaires gérés par l'ordinateur, moteur physique et générateur de sudokus, programmés sans moteur de jeu. Plus de 150 tests automatisés.",
+    proj15Tag: 'Web & 3D',
+    proj15Title: 'Elles ont écrit le code',
+    proj15Desc:
+      "Voyage en 3D à l'intérieur d'un ordinateur, à la rencontre de 27 pionnières de l'informatique. Le défilement guide la caméra de pièce en pièce, avec des scènes à manipuler et des sources pour chaque fiche. Utilisable au clavier et sans animation.",
     techChromeExtension: 'Extension Chrome',
     techOpenData: 'Données ouvertes',
     techAutomatedTests: 'Tests automatisés',

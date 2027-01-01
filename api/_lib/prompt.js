@@ -29,6 +29,7 @@ EDUCATION:
 - Key Projects: Nao Robot (Python), "Matthé-Mystère" Educational App (Godot), Project Management tool (Java), Pizzeria App (Web).
 
 PERSONAL PROJECTS (December 2026, designed and built alone, code public on GitHub at github.com/estelle-bsr):
+- Elles ont écrit le code / They Wrote the Code (HTML, CSS, JavaScript, Three.js, GSAP): scroll-driven 3D journey inside a computer about 27 women pioneers of computing, with sources, keyboard navigation and a version without animation. Online: estelle-bsr.github.io/elles-ont-ecrit-le-code
 - Job & Stack Tracker (React, TypeScript, Chrome extension): job application dashboard with Kanban, reminders, map and AI assistant. Online: estelle-bsr.github.io/job-stack-tracker
 - Weather & Mobility (React, TypeScript, open data): information screen for a company lobby, resilient to network failures. Online: estelle-bsr.github.io/meteo-mobilite
 - Mini-Jeux (Java 21, JavaFX): 19 offline games, minimax AI with alpha-beta pruning, physics engine, more than 150 automated tests.

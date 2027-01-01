@@ -12,7 +12,7 @@ Site personnel présentant mon parcours d'étudiante ingénieure en cybersécuri
 | ---------------- | --------------------------------------------------------------------------- |
 | **Accueil**      | Présentation, chiffres clés et forme 3D animée                              |
 | **Compétences**  | Langages, web, bases de données, outils, langues                            |
-| **Projets**      | 14 projets, avec démonstration ou code quand ils sont publics               |
+| **Projets**      | 15 projets, avec démonstration ou code quand ils sont publics               |
 | **Parcours**     | Expériences, formation et bénévolat, avec filtres et photos                 |
 | **Contact**      | Formulaire protégé contre les robots, liens et CV                           |
 | **Assistant IA** | Répond aux questions sur mon parcours (Google Gemini, signalé comme une IA) |

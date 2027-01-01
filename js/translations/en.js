@@ -155,6 +155,10 @@ export const en = {
     proj14Title: 'Offline mini-games',
     proj14Desc:
       '19 classic games in a single desktop application, from chess to billiards. Computer opponents, physics engine and sudoku generator, all written without a game engine. More than 150 automated tests.',
+    proj15Tag: 'Web & 3D',
+    proj15Title: 'They Wrote the Code',
+    proj15Desc:
+      '3D journey inside a computer to meet 27 women pioneers of computing. Scrolling moves the camera from part to part, with interactive scenes and sources for every story. Works with a keyboard and without animation.',
     techChromeExtension: 'Chrome extension',
     techOpenData: 'Open data',
     techAutomatedTests: 'Automated tests',

@@ -49,7 +49,7 @@ test('shows its texts without WebGL', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Future ingénieure')
   await expect(page.locator('.hero-stats')).toHaveCSS('opacity', '1')
-  await expect(page.locator('.stat-num').nth(1)).toHaveText('14')
+  await expect(page.locator('.stat-num').nth(1)).toHaveText('15')
 })
 
 test('shows its texts without JavaScript', async ({ browser, baseURL }) => {
@@ -82,7 +82,7 @@ test('shows the three personal projects, then all of them on demand', async ({ p
   await expect(page.locator('.project-card:visible')).toHaveCount(3)
   await expect(page.locator('.project-badge:visible')).toHaveCount(3)
   await page.getByRole('button', { name: 'Voir tous les projets' }).click()
-  await expect(page.locator('.project-card:visible')).toHaveCount(14)
+  await expect(page.locator('.project-card:visible')).toHaveCount(15)
   await expect(page.locator('.project-card').last()).toHaveCSS('opacity', '1')
   await page.getByRole('button', { name: 'Voir moins de projets' }).click()
   await expect(page.locator('.project-card:visible')).toHaveCount(3)
